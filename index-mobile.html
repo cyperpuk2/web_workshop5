@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Films&Serials — мобільна адаптація</title>
+    <style>
+        :root {
+            --bg: #0b1f2c;
+            --paper: #d2dbeb;
+            --bar: #0c2334;
+            --b2: #cdd7df;
+            --b3: #a6bed1;
+            --b4: #cdd7df;
+            --b5: #a6bed1;
+            --b6: #7f97b4;
+            --text: #0d273d;
+            --ui: #dadee1;
+            --gap: 16px;
+            --maxw: 1000px;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            font: 16px/1.6 Arial, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .bar {
+            background: var(--bar);
+            color: #fff;
+        }
+
+        .bar-inner {
+            max-width: var(--maxw);
+            margin: 0 auto;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            text-align: center
+        }
+
+        .menu a {
+            color: var(--ui);
+            text-decoration: none;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 6px;
+        }
+
+        .menu a:hover {
+            color: #fff;
+            text-decoration: underline
+        }
+
+        .chip {
+            background: var(--paper);
+            color: var(--bar);
+            padding: 8px 14px;
+            border-radius: 10px;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, .12);
+            font-weight: 800;
+        }
+
+        footer .copy {
+            opacity: .85
+        }
+
+        .wrap {
+            max-width: var(--maxw);
+            margin: 0 auto;
+            padding: 16px
+        }
+
+        .grid {
+            display: grid;
+            gap: var(--gap);
+            grid-template-columns: 1.2fr 1fr 1fr;
+            grid-template-areas: "b2 b4 b5" "b3 b4 b5" "b6 b4 b5";
+            align-items: start;
+        }
+
+        .block {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, .08);
+            padding: 16px;
+            background-clip: padding-box;
+        }
+
+        .b2 {
+            grid-area: b2;
+            background: var(--b2)
+        }
+
+        .b3 {
+            grid-area: b3;
+            background: var(--b3)
+        }
+
+        .b4 {
+            grid-area: b4;
+            background: var(--b4)
+        }
+
+        .b5 {
+            grid-area: b5;
+            background: var(--b5)
+        }
+
+        .b6 {
+            grid-area: b6;
+            background: var(--b6)
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 22px;
+            line-height: 1.25;
+            font-weight: 800
+        }
+
+        p {
+            margin: 0 0 10px
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px
+        }
+
+        .poster-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .poster-row img {
+            width: 100%;
+            height: auto
+        }
+
+        .cta {
+            display: inline-block;
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: #0d273d;
+            color: var(--paper);
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .cta:hover {
+            filter: brightness(1.05)
+        }
+
+        .cta:active {
+            transform: translateY(1px)
+        }
+
+        @media (max-width: 600px) {
+            body {
+                font-size: 17px
+            }
+
+            .bar-inner {
+                flex-direction: column
+            }
+
+            .chip {
+                align-self: stretch;
+                text-align: center
+            }
+
+            .wrap {
+                padding: 12px
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                grid-template-areas: "b2" "b3" "b4" "b5" "b6";
+            }
+
+            h1 {
+                font-size: 20px;
+                text-align: center
+            }
+
+            .poster-row {
+                justify-content: center
+            }
+
+            .cta {
+                width: 100%;
+                text-align: center
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="bar">
+        <div class="bar-inner">
+            <nav class="menu" aria-label="Основне меню"><a href="#">Головна (Flexbox)</a></nav>
+            <div class="chip">Films&Serials</div>
+        </div>
+    </header>
+    <main class="wrap">
+        <div class="grid">
+            <section class="block b2">
+                <h1>Ласкаво просимо!</h1>
+                <p>Кінопортал Films&Serials створений спеціально для поціновувачів кіноіндустрії, тут ви знайдете
+                    найкращі фільми та серіали з нашою озвучкою та офіційним дубляжем.</p>
+                <p>Зануртесь у захоплюючий світ історій, героїв і неймовірних сюжетів. Від блокбастерів до культових
+                    серіалів — ми завжди поруч, щоб зробити ваш вечір незабутнім.</p>
+            </section>
+            <section class="block b3">
+                <h1>Фільми в HD</h1>
+                <p>Зручний онлайн-кінотеатр, новинки цілодобово. Обирайте улюблені жанри й насолоджуйтесь якістю у
+                    комфортних умовах — без черг і кас.</p>
+            </section>
+            <section class="block b4">
+                <h1>Серіали онлайн</h1>
+                <p>Каталог у HD зростає. Домашні перегляди — легко: знаходьте нові історії та проводьте час із
+                    близькими.</p>
+            </section>
+            <aside class="block b5">
+                <h1>Новини</h1>
+                <p>Дуейн Джонсон каже, що схуднення пов’язане з новою роллю; грає 70-річного чоловіка…</p>
+                <p>Майкл Кейн повертається з пенсії у 92 для зйомок у фільмі Віна Дізеля…</p>
+                <p>«The Late Show with Stephen Colbert» виграє першу «Еммі» після завершення…</p>
+                <p>Тизер «Прокинься, мертвий»: Деніел Крейг повертається у ще темнішій загадці…</p>
+            </aside>
+            <section class="block b6">
+                <h1>Скоро в прокаті</h1>
+                <div class="poster-row"><img src="films.png" alt="Афіша фільмів"></div>
+                <p style="margin-top:12px;"><a class="cta" href="#">Фільми та серіали українською</a></p>
+            </section>
+        </div>
+    </main>
+    <footer class="bar">
+        <div class="bar-inner">
+            <div class="chip">Фільми та серіали українською</div>
+            <div class="copy">© 2025 h0wdothey</div>
+        </div>
+    </footer>
+</body>
+
+</html>

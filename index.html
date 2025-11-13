@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Films&Serials — Головна(Flexbox)</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="bar">
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Головна(Flexbox)</a></li>
+          <li><a href="grid.html">Головна(Grid)</a></li>
+          <li><a href="position.html">Головна(Без використання Flexbox CSS та Grid CSS)</a></li>
+        </ul>
+      </nav>
+      <div class="chip">
+        <h2>Films&Serials</h2>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="left-column">
+        <div class="top-row">
+          <section class="block b2" id="block2">
+            <h1>Ласкаво просимо!</h1>
+            <p>Кінопортал Films&Serials створений спеціально для поціновувачів кіноіндустрії, тут ви знайдете найкращі
+              фільми та серіали з нашою озвучкою та офіціним дубляжем. </p>
+            <p>Зануртесь у захоплюючий світ історій, героїв і неймовірних сюжетів. Від блокбастерів до культових
+              серіалів – Films&Serials завжди поруч, щоб зробити ваш вечір незабутнім.</p>
+          </section>
+
+          <section class="block b3" id="block3">
+            <h1>Фільми в HD</h1>
+            <p>Чим себе зайняти після важких трудових буднів? Повсякденне життя пропонує масу варіантів, але майже кожна
+              людина любить переглядати улюблені кінофільми. </p>
+            <p>Ми створили зручний і унікальний у своєму роді кінотеатр для перегляду фільмів в комфортних умовах. Вам
+              більше ніколи не доведеться шукати якусь вільну хвилинку, щоб знайти відповідні кінотеатри, встигнути
+              купити в касі або забронювати через інтернет квитки на улюблені місця. Новинки кінопрокату доступні всім
+              користувачам цілодобово!</p>
+
+            <form id="maxNumbersForm" style="margin-top:10px; background:#ffffffaa; padding:10px; border-radius:6px;">
+              <h2 style="margin:0 0 8px 0; font-size:18px;">Введіть 10 чисел</h2>
+              <div style="display:grid; grid-template-columns:repeat(5, minmax(80px,1fr)); gap:8px;">
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+                <input type="number" name="n" step="any" required>
+              </div>
+              <button type="submit"
+                style="margin-top:10px; padding:6px 10px; border-radius:6px; border:1px solid #0d273d; background:#d2dbeb; cursor:pointer;">
+                Обчислити кількість максимальних
+              </button>
+            </form>
+            <form id="boldControl" style="margin-top:12px; background:#ffffffaa; padding:10px; border-radius:6px;">
+              <fieldset style="border:1px solid #0d273d; border-radius:6px; padding:8px; margin-top:8px;">
+                <legend style="padding:0 6px;">Ширина параграфа в «6»</legend>
+                <label><input type="radio" name="w" value="40">40%</label>
+                <label><input type="radio" name="w" value="60" checked>60%</label>
+                <label><input type="radio" name="w" value="80">80%</label>
+                <label><input type="radio" name="w" value="100">100%</label>
+              </fieldset>
+              <fieldset style="border:1px solid #0d273d; border-radius:6px; padding:8px;">
+                <legend style="padding:0 6px;">Жирність тексту для блоку «6»</legend>
+                <label><input type="radio" name="fw" value="normal" checked> Normal</label>
+                <label><input type="radio" name="fw" value="bold"> Bold</label>
+                <label><input type="radio" name="fw" value="bolder"> Bolder</label>
+                <label><input type="radio" name="fw" value="lighter"> Lighter</label>
+              </fieldset>
+            </form>
+          </section>
+
+        </div>
+
+        <section class="block b6" id="block6">
+          <div style="width: 100%;">
+            <h1>Скоро в прокаті</h1>
+          </div>
+
+          <p id="b6p">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quisquam quia unde dolore aut commodi sit,
+            placeat quasi maxime! Officiis illo ullam tenetur fugiat, odio deserunt non libero cupiditate deleniti.
+          </p>
+        </section>
+      </div>
+
+      <section class="block b4" id="block4">
+        <h1>Серіали онлайн</h1>
+        <p>Що стосується пропонованого списку фільмів і серіалів, які ви можете дивитися в HD якості, то він постійно
+          розширюється і доповнюється картинами найпопулярніших хітів Голлівуду.
+          Словом, кожен шанувальник високоякісного світового кінематографа обов'язково знайде на нашому сайті те, що
+          йому принесе море задоволення від перегляду онлайн в домашніх умовах! </p>
+        <p>Запрошуй друзів, і ти чудово проведеш час разом з близькими та рідними людьми - наш ресурс стане прекрасним
+          акомпанементом для твого розслабленого і веселого відпочинку!</p>
+      </section>
+
+      <section class="block b5" id="block5">
+        <h1>Новини</h1>
+        <p>Дуейн Джонсон каже, що схуднення пов'язане з новою роллю в кіно; він грає 70-річного чоловіка, найкращим
+          другом якого є курка: «Мені ще далеко до мети»</p>
+        <p>Майкл Кейн повертається з пенсії у віці 92 років для зйомок у фільмі Він Дізеля «Останній мисливець на відьом
+          2» від Lionsgate</p>
+        <p>«The Late Show With Stephen Colbert» виграє першу в історії премію «Еммі» після завершення</p>
+        <p>Тизер фільму «Прокинься, мертвий»: Бенуа Бланк у виконанні Деніела Крейга повертається у ще більш темній
+          загадці</p>
+        <p>Річард Лінклейтер показує вам закулісся фільму «Без дихання» у першому трейлері «Nouvelle Vague»</p>
+        <p>Глава Paramount U.K. Сара Роуз очолить Королівський фонд принца Вільяма і Кейт Міддлтон</p>
+      </section>
+    </main>
+
+    <footer class="bar">
+      <div class="chip">
+        <h3>Фільми та серіали українською</h3>
+      </div>
+      <div class="copyright">© 2025 h0wdothey</div>
+    </footer>
+  </div>
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const b4 = document.getElementById('block4');
+      const b5 = document.getElementById('block5');
+      if (b4 && b5) {
+        const tmpHTML = b4.innerHTML;
+        b4.innerHTML = b5.innerHTML;
+        b5.innerHTML = tmpHTML;
+      }
+
+      const a = 3, b = 4, c = 5; 
+      function triangleArea(a, b, c) {
+        const p = (a + b + c) / 2;
+        const S = Math.sqrt(Math.max(p * (p - a) * (p - b) * (p - c), 0));
+        return S;
+      }
+      const block3 = document.getElementById('block3');
+      if (block3) {
+        const S = triangleArea(a, b, c);
+        const pEl = document.createElement('p');
+        pEl.id = 'triangle-area';
+        pEl.style.marginTop = '10px';
+        pEl.innerHTML = `Площа трикутника для a=${a}, b=${b}, c=${c}: <strong>${S.toFixed(2)}</strong>`;
+        block3.appendChild(pEl);
+      }
+
+      const form = document.getElementById('maxNumbersForm');
+
+      function setCookie(name, value, maxAgeSeconds) {
+        document.cookie = name + '=' + encodeURIComponent(value) + '; path=/; max-age=' + maxAgeSeconds;
+      }
+      function getCookie(name) {
+        const m = document.cookie.match(new RegExp('(?:^|; )' + name.replace(/([.$?*|{}()[\]\\/+^])/g, '\\$1') + '=([^;]*)'));
+        return m ? decodeURIComponent(m[1]) : null;
+      }
+      function deleteCookie(name) {
+        document.cookie = name + '=; path=/; max-age=0';
+      }
+
+      const COOKIE_NAME = 'maxInfo';
+
+      const saved = getCookie(COOKIE_NAME);
+      if (saved) {
+        if (form) form.style.display = 'none';
+
+        alert(saved + '\n\nПісля натискання «ОК» дані буде видалено з cookies.');
+        deleteCookie(COOKIE_NAME);
+        alert('Cookies видалено. Сторінка перезавантажиться до початкового стану.');
+        location.reload();
+        return; 
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const inputs = Array.from(form.querySelectorAll('input[name="n"]'));
+          if (inputs.length !== 10) {
+            alert('Потрібно рівно 10 чисел.');
+            return;
+          }
+          const values = inputs.map(i => Number(i.value));
+
+          if (values.some(v => Number.isNaN(v))) {
+            alert('Усі 10 полів мають бути коректними числами.');
+            return;
+          }
+
+          const maxVal = Math.max(...values);
+          const countMax = values.filter(v => v === maxVal).length;
+
+          const message =
+            `Максимальне значення: ${maxVal}\n` +
+            `Кількість максимальних серед 10: ${countMax}`;
+
+          alert(message);
+
+          setCookie(COOKIE_NAME, message, 86400);
+        });
+      }
+    });
+  </script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const b6 = document.getElementById('block6');
+      const b6p = document.getElementById('b6p');
+      const boldForm = document.getElementById('boldControl');
+      const FW_KEY = 'block6_font_weight';
+      const W_KEY = 'block6_p_width_percent';
+
+      function applyB6Weight(weight) {
+        if (!b6) return;
+        b6.style.fontWeight = weight;
+        b6.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li,span,div').forEach(el => {
+          el.style.fontWeight = weight;
+        });
+      }
+      function applyB6Width(percent) {
+        if (!b6p) return;
+        const v = Number(percent);
+        if (!Number.isFinite(v)) return;
+        b6p.style.width = v + '%';
+        b6p.style.maxWidth = '100%'; 
+      }
+      const savedFW = localStorage.getItem(FW_KEY);
+      if (savedFW) {
+        applyB6Weight(savedFW);
+        const savedRadio = boldForm?.querySelector(`input[name="fw"][value="${savedFW}"]`);
+        if (savedRadio) savedRadio.checked = true;
+      }
+      const savedW = localStorage.getItem(W_KEY);
+      if (savedW) {
+        applyB6Width(savedW);
+        const wRadio = boldForm?.querySelector(`input[name="w"][value="${savedW}"]`);
+        if (wRadio) wRadio.checked = true;
+      }
+
+      if (boldForm) {
+        boldForm.addEventListener('change', () => {
+          const fw = boldForm.querySelector('input[name="fw"]:checked')?.value || 'normal';
+          applyB6Weight(fw);
+          localStorage.setItem(FW_KEY, fw);
+
+          const w = boldForm.querySelector('input[name="w"]:checked')?.value || '60';
+          applyB6Width(w);
+          localStorage.setItem(W_KEY, w);
+        });
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!boldForm) return;
+        const fw = boldForm.querySelector('input[name="fw"]:checked')?.value;
+        const w = boldForm.querySelector('input[name="w"]:checked')?.value;
+        if (fw) { applyB6Weight(fw); localStorage.setItem(FW_KEY, fw); }
+        if (w) { applyB6Width(w); localStorage.setItem(W_KEY, w); }
+      }, { passive: true });
+
+      const UL_PREFIX = 'ul:';
+
+      function renderSavedULIfAny(block) {
+        const id = block.id;
+        if (!id) return;
+        const raw = localStorage.getItem(UL_PREFIX + id);
+        if (!raw) return;
+        try {
+          const items = JSON.parse(raw);
+          if (!Array.isArray(items) || items.length === 0) return;
+          block.innerHTML = '';
+          const title = document.createElement('h2');
+          title.textContent = 'Мій список';
+          const ul = document.createElement('ul');
+          ul.className = 'zebra';
+          items.forEach(txt => {
+            const li = document.createElement('li');
+            li.textContent = String(txt);
+            ul.appendChild(li);
+          });
+          block.appendChild(title);
+          block.appendChild(ul);
+        } catch { }
+      }
+
+      const candidateBlocks = Array.from(document.querySelectorAll('.block'))
+        .filter(b => /^block[1-7]$/.test(b.id));
+
+      candidateBlocks.forEach(renderSavedULIfAny);
+
+      let openPanelFor = null; 
+      function ensureULPanel(block) {
+        const existing = block.querySelector('.ul-builder');
+        if (existing) return existing;
+
+        const panel = document.createElement('div');
+        panel.className = 'ul-builder';
+        panel.style.cssText = 'margin-top:10px; padding:10px; border:1px dashed #0d273d; border-radius:6px; background:#ffffffaa;';
+        panel.innerHTML = `
+      <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+        <input type="text" class="ul-input" placeholder="Пункт списку..." style="flex:1 1 220px; padding:6px; border-radius:6px; border:1px solid #0d273d;">
+        <button type="button" class="ul-add" style="padding:6px 10px; border-radius:6px; border:1px solid #0d273d; background:#d2dbeb; cursor:pointer;">Додати пункт</button>
+        <button type="button" class="ul-save" style="padding:6px 10px; border-radius:6px; border:1px solid #0d273d; background:#c6f6d5; cursor:pointer;">Зберегти список</button>
+      </div>
+      <ul class="zebra ul-preview" style="margin-top:10px;"></ul>
+    `;
+        block.appendChild(panel);
+
+        const input = panel.querySelector('.ul-input');
+        const addBtn = panel.querySelector('.ul-add');
+        const saveBtn = panel.querySelector('.ul-save');
+        const preview = panel.querySelector('.ul-preview');
+
+        addBtn.addEventListener('click', () => {
+          const txt = (input.value || '').trim();
+          if (!txt) return;
+          const li = document.createElement('li');
+          li.textContent = txt;
+          preview.appendChild(li);
+          input.value = '';
+          input.focus();
+        });
+
+        saveBtn.addEventListener('click', () => {
+          const items = Array.from(preview.querySelectorAll('li')).map(li => li.textContent);
+          if (items.length === 0) {
+            alert('Додайте хоча б один пункт.');
+            return;
+          }
+          const key = UL_PREFIX + block.id;
+          localStorage.setItem(key, JSON.stringify(items));
+          alert('Список збережено. Після «ОК» блок покаже збережений список.');
+          renderSavedULIfAny(block);
+        });
+
+        return panel;
+      }
+
+      candidateBlocks.forEach(block => {
+        block.addEventListener('mouseup', () => {
+          const sel = window.getSelection();
+          const selectedText = sel && sel.toString().trim();
+          if (!selectedText) return;
+
+          if (openPanelFor && openPanelFor !== block.id) {
+            const openBlock = document.getElementById(openPanelFor);
+            const oldPanel = openBlock && openBlock.querySelector('.ul-builder');
+            if (oldPanel) oldPanel.remove();
+          }
+          ensureULPanel(block);
+          openPanelFor = block.id;
+        });
+      });
+    });
+  </script>
+
+</body>
+
+</html>
